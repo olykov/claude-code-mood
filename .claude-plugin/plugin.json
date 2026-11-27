@@ -1,0 +1,6 @@
+{
+  "name": "mood",
+  "version": "1.0.0",
+  "description": "Seasonal backdrop for the Claude desktop app that follows your usage limits",
+  "author": { "name": "olykov" }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "mood",
+  "description": "Seasonal backdrop for the Claude desktop app",
+  "owner": { "name": "olykov" },
+  "plugins": [{ "name": "mood", "source": "./" }]
+}
